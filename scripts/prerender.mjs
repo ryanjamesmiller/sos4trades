@@ -35,7 +35,6 @@ const META = {
   "/scorecard": ["Full Capture Scorecard | SOS Contractors & Trades", "You didn't lose that job to a cheaper bid. You lost it to silence. Score how many of your quotes your follow-up actually captures."],
   "/follow-up-builder": ["Quote Follow-Up Builder | SOS Contractors & Trades", "Give it one open quote. Get back a dated 7-touch call, text and email sequence written for that customer, ready to copy into your phone or CRM."],
   "/resources": ["The SOS Field Library | SOS Contractors & Trades", "Frameworks, field guides and real-world breakdowns from inside the SOS system for contractor and trades owners."],
-  "/community": ["SOS Pipeline Builders Network | SOS Contractors & Trades", "A free private Skool community for contractor and trades owners building their sales pipeline with the SOS framework. No pitch. Just the work."],
 };
 const esc = (v) => String(v).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 function withHead(html, route) {

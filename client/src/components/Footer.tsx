@@ -70,14 +70,14 @@ export default function Footer() {
               Take the Scorecard
             </Link>
             <div className="mt-6">
-              <p className="text-white/40 text-xs mb-2">Free starting point:</p>
+              <p className="text-white/40 text-xs mb-2">Rather talk it through?</p>
               <a
-                href="https://www.skool.com/sos-pipeline-builders-network"
+                href="https://calendly.com/ryanjamesmiller/sos-discovery-call"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#4682B4] hover:text-[#5a9fd4] text-sm font-medium transition-colors"
               >
-                Join Pipeline Builders Network →
+                Book a call with Ryan →
               </a>
             </div>
           </div>
